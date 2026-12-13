@@ -1,0 +1,16 @@
+﻿[package]
+name = "geo-exporter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+arborsight-core = { path = "../arborsight-core" }
+geo-tiler = { path = "../geo-tiler" }
+spatial-analytics = { path = "../spatial-analytics" }
+serde.workspace = true
+serde_json.workspace = true
+csv.workspace = true
+chrono.workspace = true
+tracing.workspace = true

@@ -1,0 +1,24 @@
+﻿# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Secrets & Environment
+.env
+*.pem
+*.key
+
+# Large Datasets & Raw Archives (Kaggle ZIP & Parquet)
+/data/raw/*.zip
+/data/raw/*.tif
+/data/raw/*.tiff
+/data/processed/*.parquet
+
+# Generated Outputs & Model Weights
+/outputs/
+*.safetensors
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+﻿[package]
+name = "spectral-math"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+arborsight-core = { path = "../arborsight-core" }
+ndarray.workspace = true
+rayon.workspace = true
+serde.workspace = true

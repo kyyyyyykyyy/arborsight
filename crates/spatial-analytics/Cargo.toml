@@ -1,0 +1,18 @@
+﻿[package]
+name = "spatial-analytics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+arborsight-core = { path = "../arborsight-core" }
+geo-tiler = { path = "../geo-tiler" }
+geo.workspace = true
+rstar.workspace = true
+linfa.workspace = true
+linfa-clustering.workspace = true
+ndarray.workspace = true
+serde.workspace = true
+uuid.workspace = true
+tracing.workspace = true

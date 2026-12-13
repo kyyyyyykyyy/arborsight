@@ -1,0 +1,29 @@
+﻿[package]
+name = "arborsight-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "arborsight"
+path = "src/main.rs"
+
+[dependencies]
+arborsight-core = { path = "../arborsight-core" }
+kaggle-ingestor = { path = "../kaggle-ingestor" }
+geo-tiler = { path = "../geo-tiler" }
+spectral-math = { path = "../spectral-math" }
+vision-engine = { path = "../vision-engine" }
+spatial-analytics = { path = "../spatial-analytics" }
+geo-exporter = { path = "../geo-exporter" }
+clap.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+image.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+rand.workspace = true
+arrow.workspace = true
+parquet.workspace = true
